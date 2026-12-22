@@ -1,0 +1,32 @@
+name: folio_pm
+description: "序库 Folio — 极简跨行业项目管理与文件归档工具 (Android / Windows 11 / Linux)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  file_picker: ^10.0.0
+  open_filex: ^4.6.0
+  archive: ^4.0.2
+  crypto: ^3.0.6
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
